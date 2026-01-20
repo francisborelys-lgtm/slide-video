@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider video</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section>
+      <div class="bannerVideo" id="slideShow">
+        <video
+          src="img/video1.mp4"
+          autoplay
+          muted
+          loop class="active"
+          
+        ></video>
+        <video src="./img/video2.mp4" autoplay muted loop ></video>
+        <video src="./img/video3.mp4" autoplay muted loop></video>
+        <video src="./img/video4.mp4" autoplay muted loop></video>
+      </div>
+      <div class="container">
+        <header id="navbar">
+          <a href="#" class="logo">Pokemon World</a>
+          <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Destination</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+          <span class="menuIcon" onclick="toggleMenu()"></span>
+        </header>
+        <div class="content">
+          <div class="bannerText" id="slideShowText">
+            <div class="active">
+              <h2>Kanto</h2>
+              <p>
+                Kanto es una región clásica y muy querida por los entrenadores principiantes. Sus rutas son tranquilas y conectan ciudades llenas de historia Pokémon, como Ciudad Plateada y Ciudad Azafrán. En sus bosques, cuevas y centrales eléctricas habitan Pokémon muy conocidos. Kanto es famosa por sus ocho gimnasios tradicionales y por haber sido el escenario del surgimiento del Equipo Rocket, una organización criminal que busca aprovecharse de los Pokémon. Es el lugar ideal para comenzar una aventura.
+              </p>
+            </div>
+            <div>
+              <h2>Hoenn</h2>
+              <p>
+                Hoenn es una región marcada por la naturaleza y el contraste entre tierra y mar. Grandes océanos rodean islas, mientras volcanes y selvas dan forma a paisajes intensos y variados. Los entrenadores que viajan por Hoenn suelen explorar rutas marítimas, cuevas antiguas y zonas climáticas extremas. La región es conocida por el conflicto entre el Equipo Magma y el Equipo Aqua, quienes intentan despertar Pokémon legendarios para cambiar el equilibrio natural del mundo.
+              </p>
+            </div>
+            <div>
+              <h2>Kalos</h2>
+              <p>
+                Kalos destaca por su elegancia, su arquitectura moderna y su fuerte cultura artística. Inspirada en la moda y la belleza, esta región combina ciudades luminosas con castillos antiguos y rutas floridas. En Kalos se descubrió el fenómeno de la megaevolución, una transformación temporal que fortalece el vínculo entre entrenador y Pokémon. Su historia gira en torno a los temas de la vida, la energía y las consecuencias del uso excesivo del poder.
+              </p>
+            </div>
+            <div>
+              <h2>Teselia (Unova)</h2>
+              <p>
+              Teselia es una región muy diversa y urbanizada, con grandes ciudades, puentes extensos y zonas industriales mezcladas con naturaleza. A diferencia de otras regiones, aquí muchos Pokémon son exclusivos del lugar. Teselia es conocida por su historia profunda, donde el Equipo Plasma plantea una pregunta importante: ¿es correcto que los humanos utilicen a los Pokémon en combates? Esta región invita a los entrenadores a reflexionar mientras recorren su camino.
+              </p>
+            </div>
+          </div>
+        </div>
+        <ul class="controls">
+          <li onclick="prevSlide();prevSlideText();"><img src="./img/left.png" /></li>
+          <li onclick="nextSlide();nextSlideText();"><img src="./img/right.png" /></li>
+        </ul>
+      </div>
+    </section>
+    <script src="./script.js"></script>
+  </body>
+</html>
